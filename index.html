@@ -770,6 +770,25 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 /* Portrait crop: preserve Freddy’s face inside the existing 3D frame. */
 .face .photo{object-position:50% 0%}
+
+/* Celebration effects — mobile-safe positioning and reduced-motion alternative */
+@media(max-width:600px){
+  .party-balloons .balloon3d{left:var(--mobile-x);width:var(--mobile-size);height:calc(var(--mobile-size)*1.26)}
+  #hero .party-balloons{z-index:6}
+  #stage .party-balloons{z-index:2}
+  .confetti{z-index:65}
+}
+@media(prefers-reduced-motion:reduce){
+  .party-balloons .balloon3d{
+    display:block!important;animation:none!important;bottom:auto;top:var(--rest-y);
+    transform:none!important;opacity:.75!important;
+  }
+  .confetti{
+    display:block!important;top:var(--rest-y);opacity:.8;
+    animation:empire-confetti-fade 3.5s ease-out both!important;
+  }
+  @keyframes empire-confetti-fade{0%,65%{opacity:.8}100%{opacity:0}}
+}
 </style></head><body><div id="empire-world" aria-hidden="true"><div class="world-room"></div><div class="world-shade"></div><div class="world-rays"></div><div class="world-pillar left"></div><div class="world-pillar right"></div><div class="world-dust" id="world-dust"></div></div>
 <div id="vault" class="scene" aria-label="Bóveda de entrada"><div class="vault-wall" id="vault-wall" aria-hidden="true"></div><div class="outline" aria-hidden="true"></div><div class="vault-title"><p class="kicker">Una celebración exclusiva</p><h1>FREDDY</h1><p>THE EMPIRE · 44</p></div><button class="vault-center" id="medal" type="button" aria-label="Abrir la bóveda de oro">
 <span class="safe-trim"><span class="safe-door" id="safe-door"><span class="safe-rim"></span><span class="safe-disc"></span><span class="safe-bolts" id="safe-bolts"></span><span class="safe-lock"><span class="safe-wheel" id="safe-wheel"><i></i><i></i><i></i><i></i><b>F</b></span></span><span class="safe-engraving">THE EMPIRE</span><span class="safe-year">44</span><span class="safe-hinge top"></span><span class="safe-hinge bottom"></span></span></span></button><div class="vault-actions"><button class="btn" id="unlock">Abrir la bóveda <span aria-hidden="true">→</span></button><p id="vaultStatus">El lujo de celebrar la vida</p></div></div>
@@ -972,15 +991,15 @@ if(config.dateText)$('date').textContent=config.dateText;if(config.timeText)$('t
 function tick(){if(!config.dateISO)return;let t=Math.max(0,Date.parse(config.dateISO)-Date.now());if(!Number.isFinite(t))return;$('counterNote').textContent=t?'':'¡Llegó el gran día!';['d','h','m','s'].forEach((id,i)=>{let u=[86400000,3600000,60000,1000][i];$(id).textContent=String(Math.floor(t/u)).padStart(2,'0');t%=u})}tick();if(config.dateISO)setInterval(tick,1000);
 function ambient(container,n){if(reduce||container.querySelector('.spark'))return;for(let i=0;i<n;i++){const e=document.createElement('i');e.className='spark';e.setAttribute('aria-hidden','true');e.style.setProperty('--x',(i*37%100)+'%');e.style.setProperty('--t',(8+i%6)+'s');e.style.setProperty('--d',-(i%9)+'s');container.append(e)}}
 function balloons(container,n){
- if(reduce||!container||container.querySelector('.balloon3d'))return;
+ if(!container||container.querySelector('.balloon3d'))return;
  for(let i=0;i<n;i++){
   const b=document.createElement('i');b.className='balloon3d '+(i%4===1?'black':i%4===2?'cream':'');
   const left=i%2===0?(i*7%15)-6:91+(i*3%9);
-  b.style.setProperty('--bx',left+'%');b.style.setProperty('--bs',(35+i%4*10)+'px');b.style.setProperty('--bt',(10+i%5*2)+'s');b.style.setProperty('--bd',-(i*2.7)+'s');b.style.setProperty('--bdx',(i%2?-18:18)+'px');
+  b.style.setProperty('--bx',left+'%');b.style.setProperty('--mobile-x',i%2===0?'0px':'calc(100% - var(--mobile-size))');b.style.setProperty('--mobile-size',(28+i%3*5)+'px');b.style.setProperty('--rest-y',(8+(i*23)%75)+'%');b.style.setProperty('--bs',(35+i%4*10)+'px');b.style.setProperty('--bt',(10+i%5*2)+'s');b.style.setProperty('--bd',-(i*2.7)+'s');b.style.setProperty('--bdx',(i%2?-18:18)+'px');
   container.append(b);
  }
 }
-function celebrate(){if(reduce)return;clearTimeout(confettiTimer);document.querySelectorAll('.confetti').forEach(e=>e.remove());for(let i=0;i<43;i++){const c=document.createElement('i');c.className='confetti';c.setAttribute('aria-hidden','true');const props={'--x':(i*37%100)+'%','--dx':((i%9)-4)*14+'px','--w':(4+i%5)+'px','--h':(7+i%9)+'px','--color':['#d2a35c','#f6dfa5','#b08c48','#fff2ca'][i%4],'--r':(i%2?1:-1)*(340+i*12)+'deg','--t':(2.3+i%6*.15)+'s','--d':(i%8*.06)+'s'};Object.entries(props).forEach(([k,v])=>c.style.setProperty(k,v));document.body.append(c)}confettiTimer=setTimeout(()=>document.querySelectorAll('.confetti').forEach(e=>e.remove()),3650)}
+function celebrate(){clearTimeout(confettiTimer);document.querySelectorAll('.confetti').forEach(e=>e.remove());for(let i=0,n=matchMedia('(max-width: 600px)').matches?34:43;i<n;i++){const c=document.createElement('i');c.className='confetti';c.setAttribute('aria-hidden','true');const props={'--x':(i*37%100)+'%','--rest-y':(5+(i*29)%86)+'%','--dx':((i%9)-4)*14+'px','--w':(4+i%5)+'px','--h':(7+i%9)+'px','--color':['#d2a35c','#f6dfa5','#b08c48','#fff2ca'][i%4],'--r':(i%2?1:-1)*(340+i*12)+'deg','--t':(2.3+i%6*.15)+'s','--d':(i%8*.06)+'s'};Object.entries(props).forEach(([k,v])=>c.style.setProperty(k,v));document.body.append(c)}confettiTimer=setTimeout(()=>document.querySelectorAll('.confetti').forEach(e=>e.remove()),3650)}
 let observer;function revealPanels(){if(reduce||!('IntersectionObserver' in window))return;if(observer)observer.disconnect();observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.panel').forEach(p=>{p.classList.add('reveal');observer.observe(p)})}
 // Usar exclusivamente la URL del Apps Script de Freddy, nunca la de otro evento.
 const endpoint=config.appsScriptUrl.trim(),configured=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(endpoint);
