@@ -233,7 +233,7 @@ main{animation:appear .85s ease-out both;background:#0b0a08}@keyframes appear{fr
 .pass-layout{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;margin-top:30px}.pass-frame{perspective:1000px}.pass{position:relative;width:min(100%,385px);aspect-ratio:1.65;margin:0 auto 18px;padding:clamp(19px,4vw,28px);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;isolation:isolate;overflow:hidden;transform-style:preserve-3d;border:2px solid #ffe5ac;border-radius:11px;color:#483015;background:linear-gradient(126deg,#8e6231,#f4d394 22%,#c49351 45%,#fff0c1 63%,#926231 95%);box-shadow:0 5px #815427,0 9px #3e2814,0 17px 25px #000a;animation:ticketFloat 7s ease-in-out infinite}.pass:before{content:"";position:absolute;inset:7px;border:1px solid #62421e7a;border-radius:6px;z-index:-1;background:repeating-linear-gradient(135deg,transparent 0 3px,#5136190e 3px 4px)}.pass:after{content:"";position:absolute;inset:-55%;background:linear-gradient(112deg,transparent 44%,#fff8 50%,transparent 56%);animation:passShine 6s ease-in-out infinite;pointer-events:none}.pass .pass-top,.pass .pass-bottom{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px}.pass .pass-top span{font:700 10px "Empire Sans",system-ui;letter-spacing:.2em;text-transform:uppercase}.pass-chip{width:30px;height:23px;border:1px solid #936a35;border-radius:3px;background:linear-gradient(0deg,transparent 31%,#65441e 32% 35%,transparent 36% 63%,#65441e 64% 67%,transparent 68%),linear-gradient(90deg,transparent 31%,#65441e 32% 35%,transparent 36% 63%,#65441e 64% 67%,transparent 68%)}.pass-name{font:clamp(32px,9vw,49px)/1 "Empire Serif",Georgia;letter-spacing:.025em;text-shadow:0 1px #ffe9bb}.pass-bottom b{font:39px/.95 "Empire Serif",Georgia}.pass-bottom small{font:700 9px "Empire Sans",system-ui;letter-spacing:.12em;text-transform:uppercase}.pass.unlocked{box-shadow:0 0 29px #dbaf626e,0 5px #815427,0 12px 22px #0008}@keyframes ticketFloat{0%,100%{transform:rotateY(-6deg) rotateX(3deg)}50%{transform:rotateY(6deg) rotateX(-2deg)}}@keyframes passShine{0%,25%{transform:translateX(-60%)}75%,100%{transform:translateX(60%)}}
 .form{padding:24px 20px 20px;border:1px solid #b48b4b7f;border-radius:5px;background:#0b0a08a8;box-shadow:0 5px 16px #0009;text-align:left}.form label{color:#e2c18b;font-size:10px;font-weight:700;display:block;letter-spacing:.14em;text-transform:uppercase;margin-bottom:7px}.form input,.form select{width:100%;min-width:0;min-height:50px;border:1px solid #987443;border-radius:4px;margin-bottom:18px;padding:12px;color:#f5e5c9;background:#17130d;box-shadow:inset 0 2px 5px #0007;font-size:16px}.form input::placeholder{color:#a59274}.form .btn{width:100%;margin-top:2px}#rsvp-feedback{font-size:12px;color:#e5ca95;text-align:center;margin-top:11px}#rsvp-feedback:empty{display:none}#rsvp-feedback.error{color:#ffb4a3}.test-note{font-size:11px;color:#b8a585;text-align:center;margin-top:14px}.result{padding:28px 18px;text-align:center;border:1px solid #cfac6b;border-radius:5px;background:radial-gradient(ellipse at top,#6f4c2588,#0c0a07 80%);box-shadow:inset 0 0 0 5px #16110b,0 11px 21px #0008;animation:appear .7s both}.result .check{display:grid;place-items:center;width:66px;aspect-ratio:1;margin:auto auto 14px;border-radius:50%;border:3px ridge #edc580;background:var(--metal);color:#4d2f13;font:34px "Empire Serif",Georgia;box-shadow:0 4px #765026,0 0 21px #daa45055}.result h3{font-size:29px;margin:0 0 9px;color:#ffe5ab}.result p{font-size:14px}.result .btn{margin-top:15px}@media(max-width:760px){.pass-layout{grid-template-columns:1fr;gap:22px;margin-top:23px}.form{padding:20px 14px}}
 .footer{position:relative;text-align:center;padding:69px 25px 91px;background:linear-gradient(0deg,#070604f5,#070604b5),var(--hall) 50% 28%/cover no-repeat;border-top:1px solid #a68045}.footer h2{font-size:clamp(31px,7vw,49px);max-width:590px;margin:auto;text-shadow:0 3px 15px #000}.mdsp-signature-block{display:grid;justify-items:center;gap:10px;margin-top:33px;color:#c7b08a}.mdsp-brand-signature{font:italic 16px "Empire Serif",Georgia}.mdsp-social-icons{display:flex;gap:8px}.mdsp-social-icon{width:32px;height:32px;display:grid;place-items:center;border:1px solid #a18351;border-radius:50%;color:#d9c199;text-decoration:none;background:#0b0907bb}.fixed{position:fixed;z-index:45;bottom:max(14px,env(safe-area-inset-bottom));left:14px;display:flex;gap:8px}.iconbtn{display:grid;place-items:center;width:39px;height:39px;border:1px solid #b39156;border-radius:50%;font-size:19px;background:linear-gradient(150deg,#302618,#0c0a07);box-shadow:inset 0 1px #e1b97744,0 3px #62451e,0 6px 11px #000a;color:#f4d9a2}.iconbtn:active{transform:translateY(2px)}.toast{display:none;position:fixed;z-index:70;bottom:75px;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;padding:12px 18px;text-align:center;border:1px solid #a8864c;background:#17110c;border-radius:4px;font-size:13px;color:#f5d69d;box-shadow:0 6px 17px #000b}.toast.show{display:block}
-.spark{position:absolute;pointer-events:none;left:var(--x);top:90%;width:3px;height:3px;border-radius:50%;z-index:2;background:#ffe0a0;box-shadow:0 0 8px #e4bc6a;animation:rise var(--t) linear var(--d) infinite;opacity:0}@keyframes rise{0%{transform:translateY(8vh);opacity:0}20%,70%{opacity:.6}100%{transform:translate3d(22px,-105vh,0);opacity:0}}.confetti{position:fixed;top:-20px;left:var(--x);z-index:55;width:var(--w);height:var(--h);background:var(--color);pointer-events:none;animation:fall var(--t) cubic-bezier(.14,.6,.35,1) var(--d) both}@keyframes fall{0%{transform:translateY(-5vh) rotate(0);opacity:0}8%,75%{opacity:1}100%{transform:translate3d(var(--dx),112vh,0) rotate(var(--r));opacity:0}}.reveal{opacity:0;transform:perspective(1000px) translateY(24px) rotateX(4deg);transition:opacity .7s,transform .8s}.reveal.visible{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.1s!important;transition-delay:0s!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.spark,.confetti{display:none!important}}
+.spark{position:absolute;pointer-events:none;left:var(--x);top:90%;width:3px;height:3px;border-radius:50%;z-index:2;background:#ffe0a0;box-shadow:0 0 8px #e4bc6a;animation:rise var(--t) linear var(--d) infinite;opacity:0}@keyframes rise{0%{transform:translateY(8vh);opacity:0}20%,70%{opacity:.6}100%{transform:translate3d(22px,-105vh,0);opacity:0}}.confetti{position:fixed;top:-20px;left:var(--x);z-index:55;width:var(--w);height:var(--h);background:var(--color);pointer-events:none;animation:fall var(--t) cubic-bezier(.14,.6,.35,1) var(--d) both}@keyframes fall{0%{transform:translateY(-5vh) rotate(0);opacity:0}8%,75%{opacity:1}100%{transform:translate3d(var(--dx),112vh,0) rotate(var(--r));opacity:0}}.reveal{opacity:0;transform:perspective(1000px) translateY(24px) rotateX(4deg);transition:opacity .7s,transform .8s}.reveal.visible{opacity:1;transform:none}
 @media(min-width:850px){.vault-title{padding-top:2px}.hero{background-position:center 24%}}
 
 /* V6 · mecanismo Oro y Seda, extraído del modelo Valentina y adaptado a The Empire.
@@ -317,7 +317,7 @@ main{position:relative;z-index:2;background:transparent;overflow:hidden}
 .pass{border:3px ridge #ffe9a9;box-shadow:0 5px #936631,0 9px #523519,0 13px #241608,0 20px 27px #000c,inset 0 0 0 3px #eac47b}
 .form{border:1px solid #c5a164;box-shadow:inset 0 0 0 4px #1b130b,inset 0 0 0 5px #9d783d80,0 5px #745022,0 12px 22px #0009;border-radius:10px}
 @media(max-width:760px){.editorial{gap:34px;width:calc(100% - 34px)}.panel{padding:34px 21px;border-radius:16px}.world-pillar{width:28px;opacity:.75}.world-rays{opacity:.42}}
-@media(prefers-reduced-motion:reduce){#stage .envelope{animation:none!important}.world-room,.world-pillar,.world-dust{transform:none}.world-rays,.world-dust i{animation:none!important}.portrait{animation:none!important}}
+
 
 /* V7 Magnate Gala — fase inicial inequívoca, escenario luminoso y movimiento cinematográfico. */
 #vault{position:relative;inset:auto;z-index:60;min-height:100vh;min-height:100svh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;padding:clamp(22px,4svh,45px) 24px max(26px,env(safe-area-inset-bottom));background:linear-gradient(0deg,#170f0766,#38220b22),var(--hall) center/cover no-repeat,#6b4525;perspective:1250px}
@@ -402,7 +402,7 @@ main{position:relative;z-index:2;background:transparent;overflow:hidden}
 .footer .kicker{color:#805324}.mdsp-brand-signature{color:#7b5129}.mdsp-social-icon{background:#f9e4bd;color:#78502a;box-shadow:0 3px #b88a4f,0 5px 9px #92623530}
 @media(max-height:650px){#vault{padding:18px 22px 23px}.vault-title h1{font-size:36px}.vault-center{width:min(75vw,44svh);height:min(75vw,44svh)}#stage .stage-head{padding:11px 16px 13px}#stage .stage-head h2{font-size:26px}.hero-inner{padding:18px 15px}.hero .description{font-size:15px}.age{font-size:clamp(105px,33vw,195px)}}
 @media(max-width:380px){#stage .envelope-zone{--ew:min(83vw,405px)}.hero-inner{padding:24px 14px}.hero-title{font-size:45px}.hero .description{font-size:15px}.balloon3d{opacity:.75}}
-@media(prefers-reduced-motion:reduce){.balloon3d{display:none!important}.safe-wheel,.safe-door{transition-duration:.1s!important}.stage-leaving{transition-duration:.1s!important}}
+
 
 /* V8: the envelope is really behind the opening vault, not a second scene loaded later. */
 body{background:#08121c}
@@ -454,15 +454,7 @@ body{background:#08121c}
 .footer .kicker,.mdsp-brand-signature{color:#d6b782}
 .mdsp-social-icon{background:#18344a;color:#e9c98d;box-shadow:0 3px #8b6236,0 5px 9px #0006}
 .balloon3d.cream{background:radial-gradient(ellipse at 30% 20%,#cee6fbad,#94b6d550 17%,transparent 30%),linear-gradient(145deg,#34607f,#15334d 60%,#09192a)}
-@media(prefers-reduced-motion:reduce){
- #vault .safe-wheel{transition-duration:1.8s!important}
- #vault .safe-door{transition-duration:2.4s!important}
- 
- #vault.opening .vault-center{transition-duration:1s,1.15s!important}
- #vault .vault-title,#vault .vault-actions,#vault .vault-shade,#vault .outline{transition-duration:.8s!important}
- #stage .stage-head,#stage .stage-actions{transition-duration:.65s!important}
- #stage.stage-leaving{transition-duration:.72s!important}
-}
+
 
 
 /* V10 — continuous camera advance from the vault into the actual room. */
@@ -485,10 +477,7 @@ body{background:#08121c}
 
 #stage .flyout-card{z-index:9;backface-visibility:visible;will-change:transform,clip-path}
 #stage.opening .envelope-zone{z-index:8}
-@media(prefers-reduced-motion:reduce){
- #stage .envelope-zone{transition:transform 5.25s cubic-bezier(.22,.58,.23,1)!important}
- #empire-world.cinema-approach .world-room{transition:transform 5.25s cubic-bezier(.22,.58,.23,1)!important}
-}
+
 
 
 /* V11 — ONE circular vault. A true transparent aperture overlooks the live scene. */
@@ -573,11 +562,7 @@ body{background:#08121c}
  #vault{--portal-size:min(74vw,400px,48svh)}
  #stage .envelope-zone{--ew:min(82vw,380px,65svh)}
 }
-@media(prefers-reduced-motion:reduce){
- #vault{transition:transform 3.45s cubic-bezier(.44,.08,.22,1)!important}
- #vault .safe-door{transition:transform 2.75s cubic-bezier(.24,.48,.19,1)!important}
- #stage .envelope-zone,#empire-world.cinema-approach .world-room{transition:transform 3.45s cubic-bezier(.44,.08,.22,1)!important}
-}
+
 
 /* V12 — photorealistic private-club entrance, still a true circular cutout. */
 #vault .vault-wall{
@@ -607,7 +592,7 @@ body{background:#08121c}
 
 
 .portrait-inner{transition:transform 2.25s cubic-bezier(.38,.12,.2,1)!important;will-change:transform;-webkit-transform-style:preserve-3d;transform-style:preserve-3d}
-@media(prefers-reduced-motion:reduce){.portrait-inner{transition:transform 2.25s cubic-bezier(.38,.12,.2,1)!important}}
+
 
 /* A compact, separate control dock at top right. Never covers the entrance or letter. */
 #controls{
@@ -778,7 +763,32 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   #stage .party-balloons{z-index:2}
   .confetti{z-index:65}
 }
-@media(prefers-reduced-motion:reduce){
+
+</style>
+<style id="empire-motion-reduced" media="not all">
+*,*:before,*:after{animation:none!important;transition-duration:.1s!important;transition-delay:0s!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.spark,.confetti{display:none!important}
+#stage .envelope{animation:none!important}.world-room,.world-pillar,.world-dust{transform:none}.world-rays,.world-dust i{animation:none!important}.portrait{animation:none!important}
+.balloon3d{display:none!important}.safe-wheel,.safe-door{transition-duration:.1s!important}.stage-leaving{transition-duration:.1s!important}
+
+ #vault .safe-wheel{transition-duration:1.8s!important}
+ #vault .safe-door{transition-duration:2.4s!important}
+ 
+ #vault.opening .vault-center{transition-duration:1s,1.15s!important}
+ #vault .vault-title,#vault .vault-actions,#vault .vault-shade,#vault .outline{transition-duration:.8s!important}
+ #stage .stage-head,#stage .stage-actions{transition-duration:.65s!important}
+ #stage.stage-leaving{transition-duration:.72s!important}
+
+
+ #stage .envelope-zone{transition:transform 5.25s cubic-bezier(.22,.58,.23,1)!important}
+ #empire-world.cinema-approach .world-room{transition:transform 5.25s cubic-bezier(.22,.58,.23,1)!important}
+
+
+ #vault{transition:transform 3.45s cubic-bezier(.44,.08,.22,1)!important}
+ #vault .safe-door{transition:transform 2.75s cubic-bezier(.24,.48,.19,1)!important}
+ #stage .envelope-zone,#empire-world.cinema-approach .world-room{transition:transform 3.45s cubic-bezier(.44,.08,.22,1)!important}
+
+.portrait-inner{transition:transform 2.25s cubic-bezier(.38,.12,.2,1)!important}
+
   .party-balloons .balloon3d{
     display:block!important;animation:none!important;bottom:auto;top:var(--rest-y);
     transform:none!important;opacity:.75!important;
@@ -788,7 +798,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     animation:empire-confetti-fade 3.5s ease-out both!important;
   }
   @keyframes empire-confetti-fade{0%,65%{opacity:.8}100%{opacity:0}}
-}
+
 </style></head><body><div id="empire-world" aria-hidden="true"><div class="world-room"></div><div class="world-shade"></div><div class="world-rays"></div><div class="world-pillar left"></div><div class="world-pillar right"></div><div class="world-dust" id="world-dust"></div></div>
 <div id="vault" class="scene" aria-label="Bóveda de entrada"><div class="vault-wall" id="vault-wall" aria-hidden="true"></div><div class="outline" aria-hidden="true"></div><div class="vault-title"><p class="kicker">Una celebración exclusiva</p><h1>FREDDY</h1><p>THE EMPIRE · 44</p></div><button class="vault-center" id="medal" type="button" aria-label="Abrir la bóveda de oro">
 <span class="safe-trim"><span class="safe-door" id="safe-door"><span class="safe-rim"></span><span class="safe-disc"></span><span class="safe-bolts" id="safe-bolts"></span><span class="safe-lock"><span class="safe-wheel" id="safe-wheel"><i></i><i></i><i></i><i></i><b>F</b></span></span><span class="safe-engraving">THE EMPIRE</span><span class="safe-year">44</span><span class="safe-hinge top"></span><span class="safe-hinge bottom"></span></span></span></button><div class="vault-actions"><button class="btn" id="unlock">Abrir la bóveda <span aria-hidden="true">→</span></button><p id="vaultStatus">El lujo de celebrar la vida</p></div></div>
@@ -814,7 +824,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div id="controls" class="fixed" hidden><button id="full" class="iconbtn" aria-label="Pantalla completa">⛶</button><button id="music" class="iconbtn" aria-label="Pausar música" aria-pressed="false">♫</button><button id="restart" class="iconbtn" aria-label="Volver al inicio">↻</button></div><audio id="soundtrack" loop preload="auto"></audio><div id="toast" class="toast" role="status"></div>
 <script>
 const config={"dateISO":"2027-01-16T18:00:00-05:00","dateText":"Sábado, 16 de enero de 2027","timeText":"18h00","venue":"La Joya, Topacio · Salón de Eventos","maps":"https://www.google.com/maps/search/?api=1&query=-2.0255758%2C-79.9231399","photo":"freddy.jpg","appsScriptUrl":"","music":"musica.mp3","vaultSfx":"boveda.mp3","musicLeadSeconds":2.1};
-const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const motionPreference=new URLSearchParams(location.search).get('motion');
+let reduce=motionPreference==='reduce'||(motionPreference!=='full'&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const reducedStyles=$('empire-motion-reduced');
+function applyMotionPreference(){reducedStyles.media=reduce?'all':'not all';document.documentElement.dataset.empireMotion=reduce?'reduced':'full'}
+applyMotionPreference();
+function activateCinematicMotion(){
+  if(motionPreference==='reduce')return;
+  reduce=false;applyMotionPreference();
+  // Flush the formerly reduced styles before the vault's transitions begin.
+  void document.documentElement.offsetHeight;
+}
 const vault=$('vault'),stage=$('stage'),main=$('main'),controls=$('controls'),audio=$('soundtrack'),music=$('music');let gateTimer,letterTimer,toastTimer,opened=false,muted=false,confettiTimer;
 function notify(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3200)}
 audio.src=config.music; audio.volume=.52;
@@ -832,6 +853,7 @@ let safeTimer,portalTimer,departTimer,approachTimer; const world=$("empire-world
 for(let i=0;i<20;i++){const bolt=document.createElement('i');bolt.className='safe-bolt';const a=i*Math.PI/10;bolt.style.left=(50+43*Math.cos(a))+'%';bolt.style.top=(50+43*Math.sin(a))+'%';$('safe-bolts').append(bolt)}
 function openVault(){
  if(vault.classList.contains('unlocking'))return;
+ activateCinematicMotion();
  playVaultSound();vault.classList.add('unlocking');$('unlock').disabled=true;$('medal').disabled=true;$('vaultStatus').textContent='Desbloqueando la bóveda…';
  // Not a simulated preview: mount the same destination scene under a real circular hole.
  stage.classList.add('cinema-wait');world.classList.add('cinema-wait');
@@ -859,6 +881,10 @@ function openVault(){
    },3550);
   },2900);
  },1750);
+}
+if(reduce&&motionPreference!=='reduce'){
+ $('unlock').setAttribute('aria-label','Abrir la bóveda y activar la experiencia 3D');
+ $('vaultStatus').textContent='Toca para iniciar la experiencia 3D';
 }
 $('unlock').onclick=openVault;$('medal').onclick=openVault;
 const introFrame=typeof requestAnimationFrame==='function'
